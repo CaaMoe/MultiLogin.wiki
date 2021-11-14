@@ -41,14 +41,14 @@ MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依�
 
 ## Yggdrasil 服务端配置例子
 
-* 添加 Minecraft 原版验证服务器
+### 配置 Minecraft 原版验证服务器
 
       official:
         name: "正版"
         body:
           url: "https://sessionserver.mojang.com/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
 
-* 添加 Blessing Skin 类型验证服务器
+### 配置 Blessing Skin 类型验证服务器
 
       blessingSkin:
         name: "Blessing Skin"
@@ -57,7 +57,7 @@ MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依�
           # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
           url: "{url}/sessionserver/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
 
-* 添加 统一通行证 账户验证服务器
+### 配置 统一通行证 账户验证服务器
 
       nide8:
         name: "统一通行证"
@@ -123,4 +123,5 @@ MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依�
 * [@YggdrasilOfficialProxy](https://github.com/YggdrasilOfficialProxy/YggdrasilOfficialProxy)
 * [@CustomSkinLoader](https://github.com/xfl03/MCCustomSkinLoader)
 * [@统一通行证](https://login2.nide8.com:233)
+* [MCBBS 发布帖](https://www.mcbbs.net/thread-1147850-1-1.html)
 * [QQ Group](https://jq.qq.com/?_wv=1027&k=WrOTGIC7)
