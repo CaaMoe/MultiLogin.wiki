@@ -2,7 +2,7 @@
 
 ## 前言
 
-[authlib-injector](https://github.com/to2mbn/authlib-injector) 及其 
+在 [authlib-injector](https://github.com/to2mbn/authlib-injector) 及其 
 [技术规范](https://github.com/yushijinhun/authlib-injector/wiki/Yggdrasil-%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%8A%80%E6%9C%AF%E8%A7%84%E8%8C%83)
 发布后，
 出现了很多第三方的 Yggdrasil 服务器，但是它并不支持应用多个 Yggdrasil 服务器，
@@ -38,6 +38,34 @@ MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依�
 配置文件位于`multilogin/config.yml`，
 
 自定义语言文件请新建`multilogin/message.properties`
+
+## Yggdrasil 服务端配置例子
+
+* 添加 Minecraft 原版验证服务器
+
+      official:
+        name: "正版"
+        body:
+          url: "https://sessionserver.mojang.com/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
+
+* 添加 Blessing Skin 类型验证服务器
+
+      blessingSkin:
+        name: "Blessing Skin"
+        body:
+    
+          # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
+          url: "{url}/sessionserver/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
+
+* 添加 统一通行证 账户验证服务器
+
+      nide8:
+        name: "统一通行证"
+        body:
+    
+          # 假设当前服务器 UID 为 {uid}
+          url: "https://auth2.nide8.com:233/{uid}/sessionserver/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
+
 
 # 命令、权限和变量
 
