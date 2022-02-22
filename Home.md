@@ -2,33 +2,6 @@
 
 ## 前言
 
-在 [authlib-injector](https://github.com/to2mbn/authlib-injector) 及其 
-[技术规范](https://github.com/yushijinhun/authlib-injector/wiki/Yggdrasil-%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%8A%80%E6%9C%AF%E8%A7%84%E8%8C%83)
-发布后，
-出现了很多第三方的 Yggdrasil 服务器，但是它并不支持应用多个 Yggdrasil 服务器，
-这将导致用户需要使用服务器指定的账号才能登录游戏。本项目就是为了实现多 Yggdrasil 共存而诞生的。
-
-## 共存后出现的一些问题
-
-众所周知，原版 Minecraft 开启了在线验证的服务端都是以从 Yggdrasil API 验证通过后传来的 UUID 作为主键来分发和记录用户数据的，
-Yggdrasil 服务端在这里起到维护用户 UUID 的唯一性的作用。
-而第三方 Yggdrasil API 数据不共享，共存后难以确保 UUID 的唯一性，难免会产生 UUID 碰撞的问题。
-而 UUID 重复往往将会造成用户数据混乱，甚至不明用户可以借助这一个漏洞使用超级管理员账户的 UUID 成功混入游戏，
-这造成的损失并不是一般的维护者能承受得住的，这是实现共存后面临的最大且危害最严重的一个问题。
-
-在共存的环境下也会产生同名账户，同名账户使得命令中的用户选择器失效，导致命令执行偏差。
-然而很多 Yggdrasil API 提供商没有像 Mojang 那样拥有改名的冷却期和缓冲期，重名实现容易且代价很小，
-潜在危害也是不可估量的。
-
-由于 Mojang 对 Java 版材质（皮肤）安全问题的更新 （[详见此处](https://www.minecraft.net/en-us/article/minecraft-java-edition-skins-issue-update)），对 Mojang 认为安全的材质都将会附加一段签名字串，
-使得原版 Minecraft 客户端只会显示具有 Mojang 签名的材质，
-对此，[authlib-injector](https://github.com/to2mbn/authlib-injector) 实现了个让原版和预设的 Yggdrasil API 材质公钥共存的做法，
-这至少可以让共存后所有用户都能看到 Mojang 签名的材质，但是，未使用
-[authlib-injector](https://github.com/to2mbn/authlib-injector) （使用 Mojang Yggdrasil API）的用户看不到第三方 Yggdrasil 下的用户的材质，
-不同第三方 Yggdrasil 下的用户却互相看不到对方的材质，这就需要使用 [CustomSkinLoader](https://github.com/xfl03/MCCustomSkinLoader) 来帮忙了。
-
-共存后，Mojang API 已经没有意义，白名单程序将会彻底失效，也会造成各种奇怪的问题。
-
 # 快速上手
 
 MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依赖，
