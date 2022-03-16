@@ -4,13 +4,13 @@
 
 # 快速上手
 
-MultiLogin 不需要更改 JVM 启动参数，也没有必须安装的前置依赖，
-在**联网**的的环境下将合适的版本拖动至plugins(mods)文件夹下即可使用。
-初次使用将会花费一些时间来下载缺失文件。
+MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置依赖，
+在**联网**的环境下将合适的版本拖动至 `plugins` 文件夹下即可使用。
+初次使用将会花费一些时间来下载缺失的文件。
 
-配置文件位于`multilogin/config.yml`，
+配置文件位于 `multilogin/config.yml`，
 
-自定义语言文件请新建`multilogin/message.properties`
+自定义语言文件请新建 `multilogin/message.properties`
 
 ## Yggdrasil 服务端配置例子
 
