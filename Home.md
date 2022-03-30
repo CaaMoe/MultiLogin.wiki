@@ -1,10 +1,10 @@
 # 介绍
 
-此 `猫踢螺钉` 是一款服务端插件，功能是让您的服务器能够支持正版与多种外置登录共存，用来连接两个或多个外置验证服务器下的玩家，让他们能在一起玩。
+此 `猫踢螺钉` 是一款服务端插件，功能是让您的服务器能够支持正版与多种外置登录共存，用来连通两个或多个外置认证服务器下的玩家，让他们能在一起玩。
 
 # 快速上手
 
-MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置依赖， 在**联网**的环境下将合适的版本拖动至 `plugins` 文件夹下即可使用。 初次使用将会花费一些时间来下载缺失的文件。
+MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置插件依赖， 在**联网**的环境下将合适的版本拖动至 `plugins` 文件夹下即可使用。 初次使用将会花费一些时间来下载缺失的依赖文件。
 
 配置文件位于 `multilogin/config.yml`，
 
@@ -39,34 +39,34 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
 
 # 命令、权限和变量
 
-| 命令 | 权限 | 简介 |
-|  ----  | ----  | --- |
-|  |  command.multilogin.tab.complete | 补全命令时所需要的权限|
-| /multilogin reload                                                    |  command.multilogin.reload            | 重新加载配置文件|
-| /multilogin yggdrasil info <yggdrasil_path>                            |  command.multilogin.yggdrasil.info            | 获得 Yggdrasil 信息|
-| /multilogin yggdrasil list                                            |  command.multilogin.yggdrasil.list            | 获得 Yggdrasil 列表|
-| /multilogin userdata info <online_uuid>                                |  command.multilogin.userdata.info            | 获得一条用户记录|
-| /multilogin userdata modify yggdrasil <yggdrasil_path> <online_uuid>    |  command.multilogin.userdata.modify.yggdrasil            | 更改某用户的登入方式|
-| /multilogin userdata modify redirect <redirect_uuid> <online_uuid>    |  command.multilogin.userdata.modify.redirectUuid            | 更改某用户的游戏内UUID|
-| /multilogin userdata remove <online_uuid>                                |  command.multilogin.userdata.remove            | 移除某用户的记录|
-| /multilogin skinrestorer remove <online_uuid>                            |  ommand.multilogin.skinrestorer.remove            | 移除某用户的皮肤修复记录|
-| /multilogin skinrestorer removeAll                                    |  command.multilogin.skinrestorer.remove.all            | 移除所有用户的皮肤修复记录|
-| /multilogin confirm                                                    |  command.multilogin.confirm            | 确认当前风险操作|
-| /multilogin list                                                        |  command.multilogin.list            | 获得玩家列表|
-| /multilogin update                                                    |  command.multilogin.update            | 检查更新|
-| /whitelist add <name&#124;uuid>                                        |  command.multilogin.whitelist.add            | 白名单添加|
-| /whitelist remove <name&#124;uuid>                                    |  command.multilogin.whitelist.remove            | 白名单移除|
-| /whitelist list                                                        |  command.multilogin.whitelist.list            | 白名单列表|
-| /whitelist clearCache                                                    |  command.multilogin.whitelist.clearCache            | 清除缓存白名单|
+| 命令                                                                   | 权限                                              | 简介              |
+|----------------------------------------------------------------------|-------------------------------------------------|-----------------|
+|                                                                      | command.multilogin.tab.complete                 | 补全命令时所需要的权限     |
+| /multilogin reload                                                   | command.multilogin.reload                       | 重新加载配置文件        |
+| /multilogin yggdrasil info <yggdrasil_path>                          | command.multilogin.yggdrasil.info               | 获得 Yggdrasil 信息 |
+| /multilogin yggdrasil list                                           | command.multilogin.yggdrasil.list               | 获得 Yggdrasil 列表 |
+| /multilogin userdata info <online_uuid>                              | command.multilogin.userdata.info                | 获得一条用户记录        |
+| /multilogin userdata modify yggdrasil <yggdrasil_path> <online_uuid> | command.multilogin.userdata.modify.yggdrasil    | 更改某用户的登入方式      |
+| /multilogin userdata modify redirect <redirect_uuid> <online_uuid>   | command.multilogin.userdata.modify.redirectUuid | 更改某用户的游戏内UUID   |
+| /multilogin userdata remove <online_uuid>                            | command.multilogin.userdata.remove              | 移除某用户的记录        |
+| /multilogin skinrestorer remove <online_uuid>                        | ommand.multilogin.skinrestorer.remove           | 移除某用户的皮肤修复记录    |
+| /multilogin skinrestorer removeAll                                   | command.multilogin.skinrestorer.remove.all      | 移除所有用户的皮肤修复记录   |
+| /multilogin confirm                                                  | command.multilogin.confirm                      | 确认当前风险操作        |
+| /multilogin list                                                     | command.multilogin.list                         | 获得玩家列表          |
+| /multilogin update                                                   | command.multilogin.update                       | 检查更新            |
+| /whitelist add <name&#124;uuid>                                      | command.multilogin.whitelist.add                | 白名单添加           |
+| /whitelist remove <name&#124;uuid>                                   | command.multilogin.whitelist.remove             | 白名单移除           |
+| /whitelist list                                                      | command.multilogin.whitelist.list               | 白名单列表           |
+| /whitelist clearCache                                                | command.multilogin.whitelist.clearCache         | 清除缓存白名单         |
 
-| 变量 | 简介 |
-|  ----  | --- |
-| %multilogin_currentname%   | 玩家当前的游戏 ID|
-| %multilogin_onlineuuid%   | 玩家在线的 UUID|
-| %multilogin_redirecteduuid%   | 玩家在游戏内的 UUID|
-| %multilogin_whitelist%  | 玩家是否具有白名单|
-| %multilogin_yggdrasilname%  | 玩家所在的 Yggdrasil 账户验证服务器的名字|
-| %multilogin_yggdrasilpath% | 玩家所在的 Yggdrasil 账户验证服务器的路径|
+| 简介                         | 变量                          |
+|----------------------------|-----------------------------|
+| 玩家当前的游戏 ID                 | %multilogin_currentname%    |
+| 玩家在线的 UUID                 | %multilogin_onlineuuid%     |
+| 玩家在游戏内的 UUID               | %multilogin_redirecteduuid% |
+| 玩家是否具有白名单                  | %multilogin_whitelist%      |
+| 玩家所在的 Yggdrasil 账户验证服务器的名字 | %multilogin_yggdrasilname%  |
+| 玩家所在的 Yggdrasil 账户验证服务器的路径 | %multilogin_yggdrasilpath%  |
 
 # FaQ
 
@@ -95,13 +95,13 @@ Yggdrasil 是 Minecraft Java 1.6 之后使用的账户认证方案，专门用�
   多外置的情况下就会有多份外置皮肤签名密钥，这些密钥并不会被服务端主动分发给客户端，这将导致不同外置验证下的玩家都看不到对方的皮肤。\
   好在是 `authlib-injector` 在客户端方向主动实现了正版和设定的外置皮肤密钥共存，至少能让使用 `authlib-injector` 的玩家可以看到正版的皮肤，仅此而已。
 * 白名单问题:\
-  由于实现了多外置共存，在以 name 检索玩家 uuid 时可能得不到正确的结果，获取将会变得异常困难，甚至无法实现。这将导致 Vanilla Server 的白名单彻底失效。
+  由于实现了多外置共存，在以 name 检索玩家 uuid 时可能得不到正确的结果，获取将会变得异常困难，甚至无法实现。这将导致 Vanilla Server 的白名单部分失效。
 
 以上是外置共存后最关键的问题，还有很多。。。
 
 ## MultiLogin 是怎么处理这些安全问题的呢？
 
-e
+待编辑
 
 # 相关链接
 
