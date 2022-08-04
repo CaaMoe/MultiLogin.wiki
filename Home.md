@@ -22,7 +22,7 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
         body:
     
           # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
-          url: "{url}/sessionserver/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
+          url: "{url}/sessionserver/session/minecraft/hasJoined?username={0}&serverId={1}{2}"
 
 ### 配置 统一通行证 账户验证服务器
 
@@ -31,7 +31,7 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
         body:
     
           # 假设当前服务器 UID 为 {uid}
-          url: "https://auth2.nide8.com:233/{uid}/sessionserver/session/minecraft/hasJoined?username={username}&serverId={serverId}{passIpContent}"
+          url: "https://auth2.nide8.com:233/{uid}/sessionserver/session/minecraft/hasJoined?username={0}&serverId={1}{2}"
 
 
 # FaQ
