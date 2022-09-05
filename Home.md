@@ -10,21 +10,21 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
 
 ### 配置 Minecraft 原版验证服务器
     hasJoined:
-	    official:{}
+      official:{}
 
 ### 配置 Blessing Skin 类型验证服务器
     hasJoined:
-	    blessingSkin:
-		    # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
-		    apiRoot: {url}
+      blessingSkin:
+        # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
+        apiRoot: {url}
 
 ### 或是自定义验证服务器
     hasJoined:
-        custom:
-		    url: ""
-			method: 'GET'
-			ipContent: ""
-			postContent: ""
+      custom:
+        url: ""
+          method: 'GET'
+          ipContent: ""
+          postContent: ""
 			
 # 指令和权限
 
