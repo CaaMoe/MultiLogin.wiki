@@ -48,7 +48,7 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
 |/multilogin whitelist add &lt;username&gt;														|command.multilogin.whitelist.add				|缓冲白名单添加						|
 |/multilogin whitelist remove &lt;username&gt;													|command.multilogin.whitelist.remove			|缓冲白名单移除						|
 |/multilogin whitelist permanent add &lt;yggdrasilId&gt; &lt;onlineUUID&gt;						|command.multilogin.whitelist.permanent.add		|指定白名单添加						|
-|/multilogin whitelist permanent remove &ltyggdrasilId> &ltonlineUUID>							|command.multilogin.permanent.remove			|指定白名单移除						|
+|/multilogin whitelist permanent remove &lt;yggdrasilId&gt; &lt;onlineUUID&gt;							|command.multilogin.permanent.remove			|指定白名单移除						|
 
 
 # FaQ
