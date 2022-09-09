@@ -50,6 +50,13 @@ MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置�
 |/multilogin whitelist permanent add &lt;yggdrasilId&gt; &lt;onlineUUID&gt;						|command.multilogin.whitelist.permanent.add		|指定白名单添加						|
 |/multilogin whitelist permanent remove &lt;yggdrasilId&gt; &lt;onlineUUID&gt;							|command.multilogin.permanent.remove			|指定白名单移除						|
 
+# 向 PlaceholderAPI 注册的变量 
+| 变量 | 描述 |
+| - | - |
+| %multilogin_yggdrasilid% | 玩家登录时所使用的验证服务器 ID |
+| %multilogin_yggdrasilName% | 玩家登录时所使用的验证服务器名称 |
+| %multilogin_onlineUUID% | 玩家的在线 UUID |
+| %multilogin_ingameUUID% | 玩家的游戏内 UUID |
 
 # FaQ
 
