@@ -1,61 +1,11 @@
-# 介绍
+猫踢螺钉是一种娱乐游戏，通常相当有趣，也可以用来锻炼动物的技能和协调性。它包括一个小球或螺钉，用来让猫尝试踢而不受到伤害。
 
-此 `猫踢螺钉` 是一款服务端插件，功能是让您的服务器能够支持正版与多种外置登录共存，用来连通两个或多个外置认证服务器下的玩家，让他们能在一起玩。
+猫踢螺钉通常有多种变种，从简单的螺丝（比如螺帽）到复杂的花纹和设计。它们也可以通过添加气球将其变成一种必须使用力量才能弹起的游戏。有时猫还会用尾巴来敲打球，这也是一种猫踢螺钉游戏。
 
-# 快速上手
+猫踢螺钉游戏能够帮助猫发挥其天生的本能，但也有人认为，它们有时会引起不必要的伤害。因此，建议只在有支持者的情况下才进行此类活动，以免造成任何不良后果。
 
-MultiLogin 不需要更改 `JVM` 启动参数，也没有必须安装的前置插件依赖， 在**联网**的环境下将合适的版本拖动至 `plugins` 文件夹下即可使用。 初次使用将会花费一些时间来下载缺失的依赖文件。
+在玩猫踢螺钉游戏时，应使用小型球或螺钉，以免伤及宠物的眼睛或者鼻子。最好使用安全的材料，并遵守所有指示来确保安全。此外，可以尝试添加一些食物或玩具以增加猫的兴趣，这样可以让它们更愿意参与游戏。
 
-##  Yggdrasil 服务端配置例子
+在玩猫踢螺钉游戏时，应该积极赞赏宠物，并重新定义它们的行为表现。此外，猫踢螺钉游戏还应该尽可能地扩大参与者的数量，这样可以更好地增强兴趣并加强人际交往。积极地赞赏宠物和重新定义它们的行为表现是积蓄技术的重要思想，它可以帮助猫保持一个积极的心态，并使它们更有动力参加游戏。此外，还可以使用回馈机制（比如食物或玩具奖励）来让猫更有动力参与游戏，同时增强它们的兴趣。
 
-### 配置 Minecraft 原版验证服务器
-    hasJoined:
-      official:{}
-
-### 配置 Blessing Skin 类型验证服务器
-    hasJoined:
-      blessingSkin:
-        # 假设当前 Blessing Skin 的 Yggdrasil api 地址为 {url}
-        apiRoot: {url}
-
-### 或是自定义验证服务器
-    hasJoined:
-      custom:
-        url: ""
-          method: 'GET'
-          ipContent: ""
-          postContent: ""
-			
-# 指令和权限
-
-| 指令																							| 权限											| 说明								|
-| -																								| -												| -									|
-|																								|command.multilogin.tab.complete				|指令补全时所需的权限				|
-|/multilogin reload																				|command.multilogin.reload						|重载插件配置和语言文件				|
-|/multilogin eraseUsername &lt;username&gt;														|command.multilogin.eraseusername				|清除用户名占用						|
-|/multilogin list																				|command.multilogin.list						|返回带验证方式的在线玩家列表		|
-|/multilogin confirm																			|command.multilogin.confirm						|确认当前风险操作					|
-|/multilogin search login byName &lt;username&gt;												|command.multilogin.search.login.byname			|以用户名查询所有可能的登录方式		|
-|/multilogin search login byInGameUUID &lt;inGameUUID&gt;										|command.multilogin.search.login.byingameuuid	|以游戏内uuid查询所有可能的登录方式	|
-|/multilogin search inGameUUID byName &lt;username&gt;											|command.multilogin.search.ingameuuid.byname	|以用户名查询游戏内uuid				|
-|/multilogin search inGameUUID byProfile &lt;yggdrasilId&gt; &lt;onlineUUID&gt;					|command.multilogin.search.ingameuuid.byprofile	|以在线档案查询游戏内uuid			|
-|/multilogin search current &lt;username&gt;													|command.multilogin.search.current				|以用户名查询在线玩家的登录方式		|
-|/multilogin user merge byName &lt;yggdrasilId&gt; &lt;onlineUUID&gt; &lt;username&gt;			|command.multilogin.merge.byname				|通过用户名来合并指定游戏档案		|
-|/multilogin user merge byInGameUUID &lt;yggdrasilId&gt; &lt;onlineUUID&gt; &lt;inGameUUID&gt;	|command.multilogin.merge.byingameuuid			|通过游戏内uuid来合并指定游戏档案	|
-|/multilogin user mergeMe byName &lt;username&gt;												|command.multilogin.mergeme.byname				|通过用户名来合并当前游戏档案		|
-|/multilogin user mergeMe byInGameUUID &lt;inGameUUID&gt;										|command.multilogin.mergeme.byingameuuid		|通过游戏内uuid来合并当前游戏档案	|
-|/multilogin user remove profile &lt;yggdrasilId&gt; &lt;onlineUUID&gt;								|command.multilogin.remove.profile				|移除一份在线游戏档案				|
-|/multilogin whitelist add &lt;username&gt;														|command.multilogin.whitelist.add				|缓冲白名单添加						|
-|/multilogin whitelist remove &lt;username&gt;													|command.multilogin.whitelist.remove			|缓冲白名单移除						|
-|/multilogin whitelist permanent add &lt;yggdrasilId&gt; &lt;onlineUUID&gt;						|command.multilogin.whitelist.permanent.add		|指定白名单添加						|
-|/multilogin whitelist permanent remove &lt;yggdrasilId&gt; &lt;onlineUUID&gt;							|command.multilogin.permanent.remove			|指定白名单移除						|
-
-# 相关链接
-
-* [Authentication wiki](https://wiki.vg/Authentication)
-* [@authlib-injector](https://github.com/yushijinhun/authlib-injector)
-* [@authlib-injector wiki](https://github.com/yushijinhun/authlib-injector/wiki)
-* [@YggdrasilOfficialProxy](https://github.com/YggdrasilOfficialProxy/YggdrasilOfficialProxy)
-* [@CustomSkinLoader](https://github.com/xfl03/MCCustomSkinLoader)
-* [MCBBS 发布帖](https://www.mcbbs.net/thread-1147850-1-1.html)
-* [QQ Group](https://jq.qq.com/?_wv=1027&k=WrOTGIC7)
+当你玩猫踢螺钉游戏时，应注意不要将球投向太远或太高，以免激发宠物的过度活动或不必要的伤害。另外，也要注意不要让猫陷入过度疲劳，应控制游戏时间，以保证它在游戏中得到适当休息。
