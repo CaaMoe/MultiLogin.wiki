@@ -158,4 +158,4 @@ Service，可以参考  [multilogin/examples](https://github.com/CaaMoe/MultiLog
 MultiLogin的闸门支持默认是关闭状态，使用时需要在 `config.yml` 中启用掉它，其次需要在 `multilogin/services` 目录下配置
 Floodgate 相关的 Service。
 
-**在启用砸门支持后，原先 Floodgate 的账户连接功能 `linkaccount` 将会失效**
+**在启用闸门支持后，原先 Floodgate 的账户连接功能 `linkaccount` 将会失效**
