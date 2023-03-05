@@ -10,7 +10,7 @@ MultiLogin 是一个简单的实现 UUID 管理和多外置共存的插件
 
 ### 简单配置
 
-首先需要前往 `multilogin/services` 目录下配置
+第一次使用需要前往 `multilogin/services` 目录下配置
 Service，可以参考  [multilogin/examples](https://github.com/CaaMoe/MultiLogin/tree/v6/core/src/main/resources/examples)
 来编写 Service。
 
@@ -152,3 +152,10 @@ Service，可以参考  [multilogin/examples](https://github.com/CaaMoe/MultiLog
     * 描述: 查询指定档案信息
     * 参数
         * `<档案信息>` 指定需要查询的目标
+
+## Floodgate支持
+
+MultiLogin的闸门支持默认是关闭状态，使用时需要在 `config.yml` 中启用掉它，其次需要在 `multilogin/services` 目录下配置
+Floodgate 相关的 Service。
+
+**在启用砸门支持后，原先 Floodgate 的账户连接功能 `linkaccount` 将会失效**
