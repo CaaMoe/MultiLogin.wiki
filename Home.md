@@ -14,7 +14,7 @@ MultiLogin 是一个简单的实现 UUID 管理和多外置共存的插件
 Service，可以参考  [multilogin/examples](https://github.com/CaaMoe/MultiLogin/tree/v6/core/src/main/resources/examples)
 来编写 Service。
 
-比如将文件 [multilogin/examples/official.yml](https://github.com/CaaMoe/MultiLogin/blob/v6/core/src/main/resources/examples/offical.yml)
+比如将文件 [multilogin/examples/official.yml](https://github.com/CaaMoe/MultiLogin/blob/v6/core/src/main/resources/examples/official.yml)
 复制到 `multilogin/services` 目录下，编辑 id 以允许正版玩家登录游戏。
 
 又或者将文件 [multilogin/examples/littleskin.yml](https://github.com/CaaMoe/MultiLogin/blob/v6/core/src/main/resources/examples/littleskin.yml)
